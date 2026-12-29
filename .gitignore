@@ -1,0 +1,38 @@
+# Local settings and secrets
+/manager-settings.json
+
+# Downloaded server files and user data
+/server/
+/steamcmd/
+/backups/
+/migrated-backups/
+
+# Locally generated game data and caches
+/map-cache/
+/item-icons/
+/items.json
+
+# Development scratch files and logs
+/veh-work/
+/manager-crash.log
+*.log
+
+# Backups and broken copies
+*.bak*
+*.broken*
+
+# Screenshots and captured images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+
+# Release archives
+/RustServerManager-v*.zip
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
